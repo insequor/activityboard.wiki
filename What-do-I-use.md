@@ -20,6 +20,7 @@ This project uses freely available icons. Following list shows which icon is tak
 * [pencil.png](https://www.flaticon.com/free-icon/pencil_2827186)
 * [rocket.png](https://www.flaticon.com/free-icon/rocket_172037)
 * [wii.png](https://www.flaticon.com/free-icon/wii_396304?term=wii&page=1&position=21)
+* [education.png] (https://www.flaticon.com/free-icon/tack_2052661)
 
 ### Sounds
 * [https://freesound.org/people/ZyryTSounds/sounds/219244/](alarm-clock-short.wav)
